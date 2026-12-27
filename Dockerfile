@@ -60,7 +60,7 @@ RUN BLOCKCHECKW_ARCH=$(cat /tmp/blockcheckw_arch) && \
     tar -xzf - -C /opt && \
     chmod +x /opt/blockcheckw
 
-FROM ginuerzh/gost:${GOST_VERSION}
+FROM ghcr.io/go-gost/gost:${GOST_VERSION}
 
 RUN apk add --no-cache \
       ipset \
