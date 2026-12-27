@@ -1,4 +1,4 @@
-![Zapret2 Version](https://img.shields.io/badge/zapret2-v1.0.5-red)
+![Zapret2 Version](https://img.shields.io/badge/zapret2-v1.0.8-red)
 
 Docker-контейнер на основе [zapret2 от bol-van](https://github.com/bol-van/zapret2) с интегрированным [gost](https://github.com/go-gost/gost) для подключения к контейнеру. Предназначен для удобной маршрутизации трафика через изолированную среду без модификации основной сети. Продолжение [ss-zapret](https://github.com/vernette/ss-zapret).
 
