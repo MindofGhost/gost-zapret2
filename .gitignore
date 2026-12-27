@@ -1,5 +1,8 @@
 .env
 config
 
+experiments
+.cache
+
 scripts/
 lua/
